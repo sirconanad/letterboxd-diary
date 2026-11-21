@@ -138,18 +138,14 @@ def export_entries(path: Path) -> tuple[list[Entry], set[tuple[str, str]]]:
     return entries, liked
 
 
-def fetch_new_entries(export: Path, known: Counter, full: bool = False
-                      ) -> list[Entry]:
-    """Parse the export and keep entries not yet committed.
+def fetch_new_entries(entries: list[Entry], known: Counter) -> list[Entry]:
+    """Keep export entries not yet committed.
 
     ``known`` is a multiset of (date, base-title) already committed; each
     matching entry consumes one slot. Returns only the entries with nothing
     left to consume, newest first (so ``main`` can reverse them into
     chronological order for committing).
     """
-    entries, _liked = export_entries(export)
-    print(f"export {export.name}: {len(entries)} diary entry/entries",
-          file=sys.stderr)
     uncommitted: list[Entry] = []
     for e in entries:
         key = key_of(e)
@@ -282,17 +278,36 @@ def load_diary_json(path: Path) -> list[dict]:
         return []
 
 
-def merge_diary(merged: list[dict], new_entries: list[Entry]):
-    """Append export entries that aren't already represented in diary.json."""
-    merged_keys = {(e.get("when"), e.get("title")) for e in merged}
-    for e in new_entries:
+def merge_diary(merged: list[dict], export_entries: list[Entry]) -> list[dict]:
+    """Align diary.json with the current export.
+
+    A film viewed twice on the same day is two separate diary entries, so
+    ``(when, title)`` is treated as a multiset, not a set: for every film/date
+    still present in the export, diary.json keeps exactly the export's rows
+    (this repairs same-day duplicates that an older set-based merge collapsed,
+    and picks up tag/rating edits). Keys that vanished from a newer export
+    (deleted logs) are preserved as-is.
+    """
+    export_by_key: dict[tuple, list[dict]] = {}
+    for e in export_entries:
         row = asdict(e)
         row["when"] = e.when.isoformat()
-        key = (row["when"], e.title)
-        if key not in merged_keys:
-            merged.append(row)
-            merged_keys.add(key)
-    return merged
+        export_by_key.setdefault((row["when"], e.title), []).append(row)
+
+    out: list[dict] = []
+    replaced: set[tuple] = set()
+    for row in merged:
+        key = (row.get("when"), row.get("title"))
+        if key in export_by_key:
+            if key in replaced:
+                continue  # this key's rows were already rewritten from the export
+            replaced.add(key)
+            out.extend(export_by_key[key])
+        else:
+            out.append(row)  # no longer in the export -> keep the old record
+
+    out.sort(key=lambda r: r["when"])
+    return out
 
 
 # -------------------------------------------------------------------- main
@@ -329,22 +344,28 @@ def main(argv: list[str]) -> int:
     print(f"already committed: {sum(known.values())} film(s)", file=sys.stderr)
 
     try:
-        new_entries = fetch_new_entries(export, known, full=args.full)
+        entries, _liked = export_entries(export)
     except (ValueError, OSError, json.JSONDecodeError) as exc:
         print(f"error: could not read export: {exc}", file=sys.stderr)
         return 1
+    print(f"export {export.name}: {len(entries)} diary entry/entries",
+          file=sys.stderr)
+
+    new_entries = fetch_new_entries(entries, known)
+
+    # Merge into diary.json (kept as a complete chronological record) against
+    # the full export so rows collapsed by older merges get topped up too.
+    merged = load_diary_json(repo / "diary.json")
+    merged = merge_diary(merged, entries)
+    (repo / "diary.json").write_text(
+        json.dumps(merged, indent=2, default=str) + "\n", encoding="utf-8")
+
     if not new_entries:
         print("no new diary entries to add", file=sys.stderr)
         return 0
     new_entries.reverse()  # newest-first -> chronological for commits
     print(f"{len(new_entries)} new film(s): "
           f"{new_entries[0].when} .. {new_entries[-1].when}", file=sys.stderr)
-
-    # Merge into diary.json (kept as a complete chronological record).
-    merged = load_diary_json(repo / "diary.json")
-    merged = merge_diary(merged, new_entries)
-    (repo / "diary.json").write_text(
-        json.dumps(merged, indent=2, default=str) + "\n", encoding="utf-8")
 
     film_paths = write_new_entries(new_entries, films_dir, base_counts)
     print(f"wrote {len(film_paths)} new film file(s)", file=sys.stderr)

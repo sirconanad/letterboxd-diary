@@ -4,38 +4,44 @@
     "title": "Perfect Days",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-01-22",
     "title": "The Boy and the Heron",
     "rating": null,
     "rewatch": false,
-    "liked": false,
-    "tags": []
+    "liked": true,
+    "tags": [],
+    "year": 2023
   },
   {
     "when": "2024-01-29",
     "title": "Perfect Days",
     "rating": null,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-01-30",
     "title": "Spirited Away",
-    "rating": null,
+    "rating": 2.5,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
-      "filmpalast"
-    ]
+      "filmpalast",
+      "cinema24",
+      "japanese with german subtitles"
+    ],
+    "year": 2001
   },
   {
     "when": "2024-03-03",
@@ -43,7 +49,8 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2023
   },
   {
     "when": "2024-03-17",
@@ -51,7 +58,8 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2023
   },
   {
     "when": "2024-03-21",
@@ -61,7 +69,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 2021
   },
   {
     "when": "2024-03-22",
@@ -69,7 +78,8 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2024
   },
   {
     "when": "2024-03-24",
@@ -77,23 +87,28 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2023
   },
   {
     "when": "2024-03-26",
     "title": "Princess Mononoke",
-    "rating": null,
+    "rating": 2.0,
     "rewatch": false,
-    "liked": false,
-    "tags": []
+    "liked": true,
+    "tags": [
+      "cinema24"
+    ],
+    "year": 1997
   },
   {
     "when": "2024-04-01",
     "title": "2001: A Space Odyssey",
     "rating": null,
     "rewatch": true,
-    "liked": false,
-    "tags": []
+    "liked": true,
+    "tags": [],
+    "year": 1968
   },
   {
     "when": "2024-04-11",
@@ -103,7 +118,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1979
   },
   {
     "when": "2024-04-18",
@@ -113,7 +129,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1984
   },
   {
     "when": "2024-04-20",
@@ -123,7 +140,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 1989
   },
   {
     "when": "2024-04-21",
@@ -133,7 +151,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-04-24",
@@ -144,17 +163,19 @@
     "tags": [
       "schauburg",
       "cinema with steve"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-04-25",
     "title": "Castle in the Sky",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1986
   },
   {
     "when": "2024-04-28",
@@ -164,17 +185,19 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1973
   },
   {
     "when": "2024-05-02",
     "title": "My Neighbor Totoro",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2024-05-05",
@@ -184,7 +207,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1950
   },
   {
     "when": "2024-05-08",
@@ -194,17 +218,20 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 1962
   },
   {
     "when": "2024-05-09",
     "title": "Princess Mononoke",
-    "rating": null,
+    "rating": 2.0,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
-      "schauburg"
-    ]
+      "schauburg",
+      "cinema24"
+    ],
+    "year": 1997
   },
   {
     "when": "2024-05-14",
@@ -214,37 +241,44 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 1980
   },
   {
     "when": "2024-05-16",
     "title": "Spirited Away",
-    "rating": null,
+    "rating": 2.5,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
-      "schauburg"
-    ]
+      "cinema24",
+      "japanese with german subtitles",
+      "schauburg saal"
+    ],
+    "year": 2001
   },
   {
     "when": "2024-05-23",
     "title": "Howl's Moving Castle",
     "rating": null,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
-      "schauburg"
-    ]
+      "schauburg",
+      "cinema24"
+    ],
+    "year": 2004
   },
   {
     "when": "2024-05-30",
     "title": "The Wind Rises",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2013
   },
   {
     "when": "2024-06-06",
@@ -254,7 +288,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1989
   },
   {
     "when": "2024-06-13",
@@ -264,17 +299,20 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1992
   },
   {
     "when": "2024-06-20",
     "title": "Princess Mononoke",
-    "rating": null,
+    "rating": 2.5,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
-      "schauburg"
-    ]
+      "schauburg",
+      "cinema24"
+    ],
+    "year": 1997
   },
   {
     "when": "2024-06-27",
@@ -284,17 +322,19 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2008
   },
   {
     "when": "2024-07-04",
     "title": "The Boy and the Heron",
     "rating": null,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-07-07",
@@ -304,7 +344,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2009
   },
   {
     "when": "2024-07-07",
@@ -314,7 +355,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-07-08",
@@ -324,7 +366,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 2009
   },
   {
     "when": "2024-07-09",
@@ -334,7 +377,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2024-07-14",
@@ -344,7 +388,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2015
   },
   {
     "when": "2024-07-16",
@@ -355,7 +400,8 @@
     "tags": [
       "schauburg",
       "preview"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2024-07-20",
@@ -366,17 +412,19 @@
     "tags": [
       "schauburg",
       "openair"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-07-21",
     "title": "2001: A Space Odyssey",
     "rating": null,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2024-07-23",
@@ -386,7 +434,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2024-07-25",
@@ -396,7 +445,8 @@
     "liked": false,
     "tags": [
       "openair"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2024-07-28",
@@ -406,7 +456,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2016
   },
   {
     "when": "2024-07-30",
@@ -416,17 +467,19 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1960
   },
   {
     "when": "2024-08-04",
     "title": "Perfect Days",
     "rating": null,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
       "openair"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-08-06",
@@ -436,17 +489,19 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1962
   },
   {
     "when": "2024-08-07",
     "title": "The Boy and the Heron",
     "rating": null,
     "rewatch": true,
-    "liked": false,
+    "liked": true,
     "tags": [
       "openair"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-08-10",
@@ -454,7 +509,8 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2006
   },
   {
     "when": "2024-08-11",
@@ -464,7 +520,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1935
   },
   {
     "when": "2024-08-13",
@@ -474,7 +531,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2002
   },
   {
     "when": "2024-08-15",
@@ -484,7 +542,8 @@
     "liked": false,
     "tags": [
       "openair"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2024-08-18",
@@ -494,7 +553,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1948
   },
   {
     "when": "2024-08-19",
@@ -502,7 +562,8 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2022
   },
   {
     "when": "2024-08-19",
@@ -510,7 +571,8 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2023
   },
   {
     "when": "2024-08-20",
@@ -520,7 +582,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1974
   },
   {
     "when": "2024-08-25",
@@ -530,7 +593,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1951
   },
   {
     "when": "2024-08-27",
@@ -540,7 +604,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2024-08-27",
@@ -550,7 +615,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1932
   },
   {
     "when": "2024-09-01",
@@ -560,7 +626,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1954
   },
   {
     "when": "2024-09-02",
@@ -570,7 +637,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1982
   },
   {
     "when": "2024-09-03",
@@ -580,7 +648,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 1987
   },
   {
     "when": "2024-09-08",
@@ -590,7 +659,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1958
   },
   {
     "when": "2024-09-08",
@@ -600,7 +670,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2024-09-09",
@@ -610,7 +681,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 2011
   },
   {
     "when": "2024-09-10",
@@ -620,7 +692,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 2003
   },
   {
     "when": "2024-09-10",
@@ -630,7 +703,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2004
   },
   {
     "when": "2024-09-14",
@@ -640,7 +714,8 @@
     "liked": false,
     "tags": [
       "crunchyroll"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2024-09-15",
@@ -650,7 +725,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1959
   },
   {
     "when": "2024-09-17",
@@ -660,7 +736,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2000
   },
   {
     "when": "2024-09-22",
@@ -670,7 +747,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1960
   },
   {
     "when": "2024-09-22",
@@ -680,7 +758,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1956
   },
   {
     "when": "2024-09-24",
@@ -690,7 +769,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1972
   },
   {
     "when": "2024-09-29",
@@ -700,7 +780,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1963
   },
   {
     "when": "2024-10-01",
@@ -710,7 +791,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2011
   },
   {
     "when": "2024-10-08",
@@ -720,7 +802,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1976
   },
   {
     "when": "2024-10-17",
@@ -730,7 +813,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1982
   },
   {
     "when": "2024-10-19",
@@ -740,7 +824,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 1987
   },
   {
     "when": "2024-11-01",
@@ -750,17 +835,19 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 2011
   },
   {
     "when": "2024-11-10",
     "title": "Kings of the Road",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1976
   },
   {
     "when": "2024-11-13",
@@ -770,7 +857,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 2016
   },
   {
     "when": "2024-11-13",
@@ -780,7 +868,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2024-11-14",
@@ -790,7 +879,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1999
   },
   {
     "when": "2024-11-15",
@@ -800,7 +890,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1981
   },
   {
     "when": "2024-11-15",
@@ -810,7 +901,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1989
   },
   {
     "when": "2024-11-16",
@@ -820,7 +912,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1984
   },
   {
     "when": "2024-11-16",
@@ -830,17 +923,19 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2008
   },
   {
     "when": "2024-11-17",
     "title": "The American Friend",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1977
   },
   {
     "when": "2024-11-17",
@@ -850,7 +945,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1994
   },
   {
     "when": "2024-11-18",
@@ -860,7 +956,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2024-11-20",
@@ -870,7 +967,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2022
   },
   {
     "when": "2024-11-24",
@@ -880,7 +978,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 2009
   },
   {
     "when": "2024-12-01",
@@ -890,17 +989,19 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1982
   },
   {
     "when": "2024-12-08",
     "title": "Paris, Texas",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1984
   },
   {
     "when": "2024-12-10",
@@ -910,7 +1011,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2001
   },
   {
     "when": "2024-12-12",
@@ -918,7 +1020,8 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2002
   },
   {
     "when": "2024-12-13",
@@ -928,7 +1031,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2003
   },
   {
     "when": "2024-12-15",
@@ -938,7 +1042,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1985
   },
   {
     "when": "2024-12-17",
@@ -948,17 +1053,19 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1953
   },
   {
     "when": "2024-12-22",
     "title": "Wings of Desire",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1987
   },
   {
     "when": "2024-12-25",
@@ -966,7 +1073,8 @@
     "rating": null,
     "rewatch": false,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 1980
   },
   {
     "when": "2024-12-29",
@@ -976,7 +1084,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2024-12-31",
@@ -986,7 +1095,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1996
   },
   {
     "when": "2024-12-31",
@@ -996,7 +1106,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2024-12-31",
@@ -1006,7 +1117,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2022
   },
   {
     "when": "2024-12-31",
@@ -1016,7 +1128,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2008
   },
   {
     "when": "2025-01-01",
@@ -1026,7 +1139,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2014
   },
   {
     "when": "2025-01-01",
@@ -1036,7 +1150,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2015
   },
   {
     "when": "2025-01-01",
@@ -1046,7 +1161,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2020
   },
   {
     "when": "2025-01-01",
@@ -1056,7 +1172,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2025-01-02",
@@ -1066,7 +1183,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2025-01-02",
@@ -1076,7 +1194,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2021
   },
   {
     "when": "2025-01-02",
@@ -1086,7 +1205,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2020
   },
   {
     "when": "2025-01-10",
@@ -1096,7 +1216,8 @@
     "liked": false,
     "tags": [
       "dvd"
-    ]
+    ],
+    "year": 1973
   },
   {
     "when": "2025-01-10",
@@ -1106,17 +1227,19 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2025-01-12",
     "title": "Faraway, So Close!",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1993
   },
   {
     "when": "2025-01-13",
@@ -1126,7 +1249,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 1990
   },
   {
     "when": "2025-01-13",
@@ -1136,7 +1260,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2012
   },
   {
     "when": "2025-01-14",
@@ -1146,7 +1271,8 @@
     "liked": false,
     "tags": [
       "dvd"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2025-01-26",
@@ -1156,7 +1282,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2000
   },
   {
     "when": "2025-02-05",
@@ -1166,7 +1293,8 @@
     "liked": false,
     "tags": [
       "dvd"
-    ]
+    ],
+    "year": 2014
   },
   {
     "when": "2025-03-04",
@@ -1177,7 +1305,8 @@
     "tags": [
       "filmpalast",
       "cinema with steve"
-    ]
+    ],
+    "year": 1996
   },
   {
     "when": "2025-03-05",
@@ -1187,7 +1316,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2018
   },
   {
     "when": "2025-03-06",
@@ -1197,7 +1327,8 @@
     "liked": false,
     "tags": [
       "dvd"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2025-03-07",
@@ -1207,38 +1338,42 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2013
   },
   {
     "when": "2025-03-08",
     "title": "The Good, the Bad and the Ugly",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1966
   },
   {
     "when": "2025-03-09",
     "title": "A Clockwork Orange",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1971
   },
   {
     "when": "2025-03-11",
     "title": "Ghost in the Shell",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "filmpalast",
       "cinema with luke"
-    ]
+    ],
+    "year": 1995
   },
   {
     "when": "2025-03-12",
@@ -1248,7 +1383,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-03-13",
@@ -1258,7 +1394,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2025-03-20",
@@ -1268,7 +1405,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2013
   },
   {
     "when": "2025-03-23",
@@ -1278,7 +1416,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1971
   },
   {
     "when": "2025-03-27",
@@ -1288,7 +1427,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2009
   },
   {
     "when": "2025-04-01",
@@ -1298,7 +1438,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 2000
   },
   {
     "when": "2025-04-03",
@@ -1308,7 +1449,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2006
   },
   {
     "when": "2025-04-05",
@@ -1318,7 +1460,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-04-10",
@@ -1328,7 +1471,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2003
   },
   {
     "when": "2025-04-14",
@@ -1338,7 +1482,8 @@
     "liked": false,
     "tags": [
       "dvd"
-    ]
+    ],
+    "year": 1997
   },
   {
     "when": "2025-04-14",
@@ -1348,7 +1493,8 @@
     "liked": false,
     "tags": [
       "dvd"
-    ]
+    ],
+    "year": 1976
   },
   {
     "when": "2025-04-17",
@@ -1358,7 +1504,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2000
   },
   {
     "when": "2025-04-20",
@@ -1368,7 +1515,8 @@
     "liked": false,
     "tags": [
       "dvd"
-    ]
+    ],
+    "year": 2021
   },
   {
     "when": "2025-05-03",
@@ -1378,7 +1526,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 2002
   },
   {
     "when": "2025-05-04",
@@ -1388,7 +1537,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1977
   },
   {
     "when": "2025-05-06",
@@ -1398,7 +1548,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2025-05-11",
@@ -1408,7 +1559,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1980
   },
   {
     "when": "2025-05-18",
@@ -1418,17 +1570,19 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1984
   },
   {
     "when": "2025-05-25",
     "title": "Blue Velvet",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1986
   },
   {
     "when": "2025-05-29",
@@ -1438,7 +1592,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-05-31",
@@ -1448,7 +1603,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2017
   },
   {
     "when": "2025-05-31",
@@ -1458,7 +1614,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2025-06-01",
@@ -1468,7 +1625,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1990
   },
   {
     "when": "2025-06-02",
@@ -1478,7 +1636,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2025-06-03",
@@ -1488,7 +1647,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 1998
   },
   {
     "when": "2025-06-04",
@@ -1498,7 +1658,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-06-05",
@@ -1508,7 +1669,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2025-06-06",
@@ -1519,7 +1681,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1970
   },
   {
     "when": "2025-06-06",
@@ -1530,7 +1693,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1971
   },
   {
     "when": "2025-06-06",
@@ -1541,7 +1705,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1966
   },
   {
     "when": "2025-06-07",
@@ -1552,7 +1717,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2025-06-07",
@@ -1563,7 +1729,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1951
   },
   {
     "when": "2025-06-07",
@@ -1574,7 +1741,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1965
   },
   {
     "when": "2025-06-07",
@@ -1585,7 +1753,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1962
   },
   {
     "when": "2025-06-07",
@@ -1596,7 +1765,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1969
   },
   {
     "when": "2025-06-08",
@@ -1607,7 +1777,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1953
   },
   {
     "when": "2025-06-08",
@@ -1618,7 +1789,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2025-06-08",
@@ -1629,7 +1801,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1956
   },
   {
     "when": "2025-06-08",
@@ -1640,7 +1813,8 @@
     "tags": [
       "7th technicolor festival",
       "schauburg"
-    ]
+    ],
+    "year": 1962
   },
   {
     "when": "2025-06-08",
@@ -1651,7 +1825,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1957
   },
   {
     "when": "2025-06-09",
@@ -1662,7 +1837,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2025-06-09",
@@ -1673,7 +1849,8 @@
     "tags": [
       "7th technicolor festival",
       "schauburg"
-    ]
+    ],
+    "year": 1952
   },
   {
     "when": "2025-06-09",
@@ -1684,7 +1861,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1971
   },
   {
     "when": "2025-06-09",
@@ -1695,7 +1873,8 @@
     "tags": [
       "schauburg",
       "7th technicolor festival"
-    ]
+    ],
+    "year": 1966
   },
   {
     "when": "2025-06-11",
@@ -1706,7 +1885,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-06-12",
@@ -1716,7 +1896,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2021
   },
   {
     "when": "2025-06-19",
@@ -1726,7 +1907,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2018
   },
   {
     "when": "2025-06-22",
@@ -1736,7 +1918,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1999
   },
   {
     "when": "2025-06-22",
@@ -1746,7 +1929,8 @@
     "liked": false,
     "tags": [
       "dvd"
-    ]
+    ],
+    "year": 2016
   },
   {
     "when": "2025-06-23",
@@ -1757,7 +1941,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-06-24",
@@ -1767,7 +1952,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 2018
   },
   {
     "when": "2025-06-25",
@@ -1778,7 +1964,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-06-26",
@@ -1788,7 +1975,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2014
   },
   {
     "when": "2025-06-27",
@@ -1798,7 +1986,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2022
   },
   {
     "when": "2025-06-28",
@@ -1808,7 +1997,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 2014
   },
   {
     "when": "2025-06-29",
@@ -1818,7 +2008,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2001
   },
   {
     "when": "2025-06-30",
@@ -1829,7 +2020,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-07-02",
@@ -1839,7 +2031,8 @@
     "liked": false,
     "tags": [
       "jellyfin"
-    ]
+    ],
+    "year": 1980
   },
   {
     "when": "2025-07-02",
@@ -1850,7 +2043,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-07-03",
@@ -1860,7 +2054,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2012
   },
   {
     "when": "2025-07-06",
@@ -1870,7 +2065,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2006
   },
   {
     "when": "2025-07-07",
@@ -1881,7 +2077,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-07-09",
@@ -1892,7 +2089,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-07-10",
@@ -1902,7 +2100,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2009
   },
   {
     "when": "2025-07-13",
@@ -1912,7 +2111,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2014
   },
   {
     "when": "2025-07-14",
@@ -1923,7 +2123,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-07-16",
@@ -1934,7 +2135,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-07-17",
@@ -1944,7 +2146,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2007
   },
   {
     "when": "2025-07-21",
@@ -1955,18 +2158,20 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-07-23",
     "title": "Electric Child",
-    "rating": 0.5,
+    "rating": 0.25,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-07-28",
@@ -1977,7 +2182,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-07-30",
@@ -1988,7 +2194,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-07-31",
@@ -1998,7 +2205,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2001
   },
   {
     "when": "2025-08-04",
@@ -2009,7 +2217,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2022
   },
   {
     "when": "2025-08-05",
@@ -2020,7 +2229,8 @@
     "tags": [
       "filmpalast",
       "best of cinema"
-    ]
+    ],
+    "year": 1975
   },
   {
     "when": "2025-08-06",
@@ -2031,7 +2241,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-08-07",
@@ -2041,7 +2252,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1998
   },
   {
     "when": "2025-08-11",
@@ -2052,7 +2264,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-08-13",
@@ -2063,7 +2276,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-08-14",
@@ -2073,7 +2287,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1996
   },
   {
     "when": "2025-08-18",
@@ -2084,7 +2299,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-08-20",
@@ -2095,7 +2311,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-08-25",
@@ -2106,7 +2323,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-08-26",
@@ -2117,7 +2335,8 @@
     "tags": [
       "blu-ray",
       "high seas"
-    ]
+    ],
+    "year": 2003
   },
   {
     "when": "2025-08-26",
@@ -2128,7 +2347,8 @@
     "tags": [
       "filmpalast",
       "anime night"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-08-27",
@@ -2138,7 +2358,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1997
   },
   {
     "when": "2025-08-27",
@@ -2149,7 +2370,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-08-28",
@@ -2160,7 +2382,8 @@
     "tags": [
       "dvd",
       "library loan"
-    ]
+    ],
+    "year": 2002
   },
   {
     "when": "2025-08-28",
@@ -2171,7 +2394,8 @@
     "tags": [
       "dvd",
       "library loan"
-    ]
+    ],
+    "year": 2012
   },
   {
     "when": "2025-08-31",
@@ -2182,7 +2406,8 @@
     "tags": [
       "blu-ray",
       "library loan"
-    ]
+    ],
+    "year": 2018
   },
   {
     "when": "2025-08-31",
@@ -2193,7 +2418,8 @@
     "tags": [
       "dvd",
       "library loan"
-    ]
+    ],
+    "year": 2007
   },
   {
     "when": "2025-09-01",
@@ -2204,7 +2430,8 @@
     "tags": [
       "dvd",
       "library loan"
-    ]
+    ],
+    "year": 1999
   },
   {
     "when": "2025-09-01",
@@ -2215,7 +2442,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-09-02",
@@ -2226,7 +2454,8 @@
     "tags": [
       "best of cinema",
       "filmpalast"
-    ]
+    ],
+    "year": 2005
   },
   {
     "when": "2025-09-05",
@@ -2236,7 +2465,8 @@
     "liked": false,
     "tags": [
       "filmrauschpalast moabit"
-    ]
+    ],
+    "year": 1983
   },
   {
     "when": "2025-09-06",
@@ -2246,7 +2476,8 @@
     "liked": false,
     "tags": [
       "filmrauschpalast moabit"
-    ]
+    ],
+    "year": 1986
   },
   {
     "when": "2025-09-11",
@@ -2256,7 +2487,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-09-15",
@@ -2267,7 +2499,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-09-16",
@@ -2277,7 +2510,8 @@
     "liked": false,
     "tags": [
       "universum city kino"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-09-17",
@@ -2288,7 +2522,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2025-09-21",
@@ -2298,7 +2533,8 @@
     "liked": false,
     "tags": [
       "blu-ray"
-    ]
+    ],
+    "year": 1993
   },
   {
     "when": "2025-09-22",
@@ -2309,18 +2545,20 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-09-24",
     "title": "One Battle After Another",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-09-28",
@@ -2331,7 +2569,8 @@
     "tags": [
       "schauburg",
       "robert redford memorial"
-    ]
+    ],
+    "year": 1976
   },
   {
     "when": "2025-09-29",
@@ -2342,7 +2581,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-10-01",
@@ -2353,7 +2593,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-10-02",
@@ -2363,7 +2604,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1950
   },
   {
     "when": "2025-10-05",
@@ -2373,7 +2615,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1973
   },
   {
     "when": "2025-10-06",
@@ -2384,7 +2627,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-10-07",
@@ -2395,7 +2639,8 @@
     "tags": [
       "filmpalast",
       "best of cinema"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2025-10-08",
@@ -2406,7 +2651,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2025-10-09",
@@ -2416,7 +2662,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1940
   },
   {
     "when": "2025-10-12",
@@ -2427,7 +2674,8 @@
     "tags": [
       "schauburg",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2025-10-13",
@@ -2438,7 +2686,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-10-14",
@@ -2448,7 +2697,8 @@
     "liked": false,
     "tags": [
       "universum city kino"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-10-15",
@@ -2459,7 +2709,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2025-10-16",
@@ -2469,7 +2720,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1935
   },
   {
     "when": "2025-10-19",
@@ -2480,7 +2732,8 @@
     "tags": [
       "schauburg",
       "traumfabrik"
-    ]
+    ],
+    "year": 1943
   },
   {
     "when": "2025-10-20",
@@ -2491,7 +2744,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-10-22",
@@ -2502,7 +2756,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-10-23",
@@ -2512,7 +2767,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1925
   },
   {
     "when": "2025-10-25",
@@ -2522,7 +2778,8 @@
     "liked": false,
     "tags": [
       "filme mit fabio"
-    ]
+    ],
+    "year": 2008
   },
   {
     "when": "2025-10-26",
@@ -2532,7 +2789,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1959
   },
   {
     "when": "2025-10-27",
@@ -2543,7 +2801,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-02",
@@ -2553,7 +2812,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 2001
   },
   {
     "when": "2025-11-02",
@@ -2563,7 +2823,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 1975
   },
   {
     "when": "2025-11-03",
@@ -2574,7 +2835,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-04",
@@ -2585,7 +2847,8 @@
     "tags": [
       "filmpalast",
       "best of cinema"
-    ]
+    ],
+    "year": 1991
   },
   {
     "when": "2025-11-05",
@@ -2596,7 +2859,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-09",
@@ -2606,7 +2870,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 2002
   },
   {
     "when": "2025-11-09",
@@ -2616,7 +2881,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-10",
@@ -2626,7 +2892,8 @@
     "liked": false,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 1942
   },
   {
     "when": "2025-11-10",
@@ -2637,7 +2904,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-11",
@@ -2648,7 +2916,8 @@
     "tags": [
       "dvd",
       "library loan"
-    ]
+    ],
+    "year": 2006
   },
   {
     "when": "2025-11-12",
@@ -2659,7 +2928,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-16",
@@ -2669,7 +2939,8 @@
     "liked": false,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 2003
   },
   {
     "when": "2025-11-17",
@@ -2680,29 +2951,32 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-18",
     "title": "Toy Story",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "4k blu-ray",
       "jellyfin"
-    ]
+    ],
+    "year": 1995
   },
   {
     "when": "2025-11-19",
     "title": "Toy Story 2",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "4k blu-ray",
       "jellyfin"
-    ]
+    ],
+    "year": 1999
   },
   {
     "when": "2025-11-19",
@@ -2713,7 +2987,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-25",
@@ -2723,27 +2998,30 @@
     "liked": false,
     "tags": [
       "filmrauschpalast moabit"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-11-27",
     "title": "Toy Story 3",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "4k blu-ray"
-    ]
+    ],
+    "year": 2010
   },
   {
     "when": "2025-11-27",
     "title": "Toy Story 4",
     "rating": null,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "4k blu-ray"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2025-12-01",
@@ -2754,7 +3032,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-12-08",
@@ -2765,7 +3044,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-12-10",
@@ -2776,7 +3056,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-12-15",
@@ -2787,7 +3068,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-12-17",
@@ -2798,7 +3080,8 @@
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-12-22",
@@ -2809,7 +3092,8 @@
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-12-27",
@@ -2819,7 +3103,8 @@
     "liked": false,
     "tags": [
       "amazon"
-    ]
+    ],
+    "year": 2018
   },
   {
     "when": "2025-12-28",
@@ -2830,7 +3115,8 @@
     "tags": [
       "schauburg",
       "preview"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-12-29",
@@ -2841,7 +3127,8 @@
     "tags": [
       "schauburg",
       "preview"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2025-12-30",
@@ -2852,7 +3139,8 @@
     "tags": [
       "schauburg",
       "preview"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-01",
@@ -2863,981 +3151,1074 @@
     "tags": [
       "blu-ray",
       "library loan"
-    ]
+    ],
+    "year": 2022
   },
   {
     "when": "2026-01-05",
     "title": "Easy Girl",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-07",
     "title": "Dust Bunny",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-12",
     "title": "Cycle of Time",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-14",
     "title": "Silent Friend",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-19",
     "title": "You Believe in Angels, Mr. Drowak?",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-20",
     "title": "Noah",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-20",
     "title": "Run Me Wild",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-20",
     "title": "Solo Show",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-21",
     "title": "Wovon sollen wir tr\u00e4umen",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-21",
     "title": "Tale Of A Sad Man",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-21",
     "title": "Harika",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-21",
     "title": "Arme Hunde",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-21",
     "title": "Wir sind da",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-21",
     "title": "Wolves",
-    "rating": 4.0,
-    "rewatch": false,
-    "liked": false,
-    "tags": [
-      "filmfestival max oph\u00fcl preis"
-    ]
-  },
-  {
-    "when": "2026-01-22",
-    "title": "Gropiusstadt Supernova",
-    "rating": 5.0,
-    "rewatch": false,
-    "liked": true,
-    "tags": [
-      "filmfestival max oph\u00fcl preis"
-    ]
-  },
-  {
-    "when": "2026-01-22",
-    "title": "H\u00e4tten wir doch die Aida genommen",
-    "rating": 4.0,
-    "rewatch": false,
-    "liked": true,
-    "tags": [
-      "filmfestival max oph\u00fcl preis"
-    ]
-  },
-  {
-    "when": "2026-01-22",
-    "title": "Hygge",
-    "rating": 3.0,
-    "rewatch": false,
-    "liked": true,
-    "tags": [
-      "filmfestival max oph\u00fcl preis"
-    ]
-  },
-  {
-    "when": "2026-01-22",
-    "title": "Der tote Winkel der Wahrnehmung",
-    "rating": 5.0,
-    "rewatch": false,
-    "liked": true,
-    "tags": [
-      "filmfestival max oph\u00fcl preis"
-    ]
-  },
-  {
-    "when": "2026-01-23",
-    "title": "Teresa\u2019s Body",
-    "rating": 3.0,
-    "rewatch": false,
-    "liked": true,
-    "tags": [
-      "filmfestival max oph\u00fcl preis"
-    ]
-  },
-  {
-    "when": "2026-01-23",
-    "title": "Affordable Solutions for a Better Life",
-    "rating": 3.0,
-    "rewatch": false,
-    "liked": true,
-    "tags": [
-      "filmfestival max oph\u00fcl preis"
-    ]
-  },
-  {
-    "when": "2026-01-23",
-    "title": "M.",
     "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2025
+  },
+  {
+    "when": "2026-01-22",
+    "title": "Gropiusstadt Supernova",
+    "rating": 2.5,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "filmfestival max oph\u00fcl preis"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-01-22",
+    "title": "H\u00e4tten wir doch die Aida genommen",
+    "rating": 2.0,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "filmfestival max oph\u00fcl preis"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-01-22",
+    "title": "Hygge",
+    "rating": 1.5,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "filmfestival max oph\u00fcl preis"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-01-22",
+    "title": "Der tote Winkel der Wahrnehmung",
+    "rating": 2.5,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "filmfestival max oph\u00fcl preis"
+    ],
+    "year": 2025
+  },
+  {
+    "when": "2026-01-23",
+    "title": "Teresa\u2019s Body",
+    "rating": 1.5,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "filmfestival max oph\u00fcl preis"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-01-23",
+    "title": "Affordable Solutions for a Better Life",
+    "rating": 1.5,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "filmfestival max oph\u00fcl preis"
+    ],
+    "year": 2025
+  },
+  {
+    "when": "2026-01-23",
+    "title": "M.",
+    "rating": 1.0,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "filmfestival max oph\u00fcl preis"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-23",
     "title": "Eyes won't see",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcls preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-23",
     "title": "Mary",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-23",
     "title": "Taut",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-23",
     "title": "The Girl Is Taken by Aliens",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-23",
     "title": "Hanteln f\u00fcr Heten",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-23",
     "title": "Vom Ende der Menschheit",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Closed for the Virus Break",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Rike",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Ein Arm ist ein Arm ist ein Arm",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Still February",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Nasty Little Things",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "White Snail",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-24",
     "title": "Every Time I Look at You",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Liquor",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-24",
     "title": "In Your Quiet Steps",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Loss of Altitude",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Graben",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "A. will raus (\u00fcber Neutralit\u00e4t)",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Non-Lieux",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-01-24",
     "title": "Babystar",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmfestival max oph\u00fcl preis"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-26",
     "title": "No Other Choice",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-01-28",
     "title": "Send Help",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-02-11",
     "title": "Dead of Winter",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-02-12",
     "title": "Princess Mononoke",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
-      "ghibli & beyond"
-    ]
+      "ghibli & beyond",
+      "cinema26"
+    ],
+    "year": 1997
   },
   {
     "when": "2026-02-14",
     "title": "Iron Lung",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "filmpalast"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-02-15",
     "title": "2001: A Space Odyssey",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "70mm"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2026-02-16",
     "title": "Hear Me: Our Summer",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "best of cinema",
       "sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-02-18",
     "title": "Marty Supreme",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-02-19",
     "title": "Angel's Egg",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ghibli & beyond"
-    ]
+    ],
+    "year": 1985
   },
   {
     "when": "2026-02-22",
     "title": "Cliffhanger",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "kult-sneak"
-    ]
+    ],
+    "year": 1993
   },
   {
     "when": "2026-02-23",
     "title": "Yellow Letters",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-02-25",
     "title": "Pillion",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-02-26",
     "title": "Scarlet",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ghibli & beyond"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-01",
     "title": "No Other Choice",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "omeu"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-02",
     "title": "Father Mother Sister Brother",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-02",
     "title": "Mr. Putifar's Wacky Plan",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2026-03-03",
     "title": "You Believe in Angels, Mr. Drowak?",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-03",
     "title": "Oldboy",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "universum city kino",
       "best of cinema",
       "omu"
-    ]
+    ],
+    "year": 2003
   },
   {
     "when": "2026-03-04",
     "title": "The History of Sound",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-05",
     "title": "The Boy and the Beast",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ghibli & beyond"
-    ]
+    ],
+    "year": 2015
   },
   {
     "when": "2026-03-08",
     "title": "Barry Lyndon",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov"
-    ]
+    ],
+    "year": 1975
   },
   {
     "when": "2026-03-08",
     "title": "2001: A Space Odyssey",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "ov",
       "70mm"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2026-03-09",
     "title": "Ida",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg"
-    ]
+    ],
+    "year": 2013
   },
   {
     "when": "2026-03-09",
     "title": "Nouvelle Vague",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-11",
     "title": "Good Luck, Have Fun, Don't Die",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-12",
     "title": "Castle in the Sky",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "ghibli & beyond"
-    ]
+    ],
+    "year": 1986
   },
   {
     "when": "2026-03-15",
     "title": "Nouvelle Vague",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "subtitled"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-16",
     "title": "DJ Ahmet",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-17",
     "title": "The Bride!",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-03-18",
     "title": "Plastic Little: The Adventures of Captain Tita",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "jellyfin",
       "fansub"
-    ]
+    ],
+    "year": 1994
   },
   {
     "when": "2026-03-18",
     "title": "American Sweatshop",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-19",
     "title": "My Neighbor Totoro",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "ghibli & beyond"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2026-03-20",
     "title": "Is This Thing On?",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-22",
     "title": "Breathless",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "omu",
       "nouvelle vague"
-    ]
+    ],
+    "year": 1960
   },
   {
     "when": "2026-03-23",
     "title": "Blue Moon",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-24",
     "title": "Project Hail Mary",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "ov",
       "universum city kino"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-03-25",
     "title": "How to Make a Killing",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-03-26",
     "title": "Pom Poko",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ghibli & beyond"
-    ]
+    ],
+    "year": 1994
   },
   {
     "when": "2026-03-27",
     "title": "The Testament of Ann Lee",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "ov",
       "70mm"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-28",
     "title": "Up",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "german dub"
-    ]
+    ],
+    "year": 2009
   },
   {
     "when": "2026-03-29",
     "title": "The 400 Blows",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "nouvelle vague",
       "omu"
-    ]
+    ],
+    "year": 1959
   },
   {
     "when": "2026-03-29",
     "title": "The Big Lebowski",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "kult-sneak",
       "german dub"
-    ]
+    ],
+    "year": 1998
   },
   {
     "when": "2026-03-30",
     "title": "VIRGIN PUNK Clockwork Girl",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
-    "tags": []
+    "tags": [],
+    "year": 2025
   },
   {
     "when": "2026-03-30",
     "title": "Second Victims",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-03-31",
     "title": "A Useful Ghost",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "german dub",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-01",
     "title": "Palestine 36",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-02",
     "title": "Wolf Children",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ghibli & beyond",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 2012
   },
   {
     "when": "2026-04-03",
     "title": "Ben-Hur",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "english with german subtitles"
-    ]
+    ],
+    "year": 1959
   },
   {
     "when": "2026-04-06",
     "title": "Rose",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "sneak",
       "cinema"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-04-07",
     "title": "The Drama",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov",
-      "cinema"
-    ]
+      "cinema26"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-04-08",
     "title": "Normal",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -3845,25 +4226,27 @@
       "ov sneak",
       "cinema",
       "top2026"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-09",
     "title": "Spirited Away",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
-      "schauburg",
       "ghibli & beyond",
       "japanese with german subtitles",
-      "cinema"
-    ]
+      "cinema26",
+      "schauburg saal"
+    ],
+    "year": 2001
   },
   {
     "when": "2026-04-12",
     "title": "Kill Bill: The Whole Bloody Affair",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -3871,36 +4254,39 @@
       "ov",
       "cinema",
       "70mm"
-    ]
+    ],
+    "year": 2004
   },
   {
     "when": "2026-04-12",
     "title": "Cl\u00e9o from 5 to 7",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "nouvelle vague",
       "french with english subs"
-    ]
+    ],
+    "year": 1962
   },
   {
     "when": "2026-04-13",
     "title": "A Private Life",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "sneak",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-15",
     "title": "Incinerate",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -3908,12 +4294,13 @@
       "ov with english subtitles",
       "id25",
       "independent days 2026"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-15",
     "title": "Humorm\u00e0tic",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -3922,12 +4309,13 @@
       "independent days 2026",
       "id25",
       "spanish with english subtitles"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-04-15",
     "title": "And That's for This Christmas",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -3936,12 +4324,13 @@
       "id25",
       "cinema",
       "bulgarian with english subtitles"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-04-15",
     "title": "Nuremberg",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -3949,12 +4338,13 @@
       "ov sneak",
       "cinema",
       "ov"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-15",
     "title": "Goodbye Milo",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -3962,12 +4352,13 @@
       "independent days 2026",
       "schauburg",
       "cinema"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-04-16",
     "title": "Africa Blanca",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -3975,12 +4366,13 @@
       "cinema",
       "id25",
       "independent days 2026"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-16",
     "title": "Summer Wars",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -3988,24 +4380,26 @@
       "cinema",
       "ghibli & beyond",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 2009
   },
   {
     "when": "2026-04-17",
     "title": "Dream Theatre",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "id25",
       "independent days 2026"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-17",
     "title": "Mi casa amarilla",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -4014,12 +4408,13 @@
       "id25",
       "independent days 2026",
       "spanish with english subtitles"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-18",
     "title": "Big City Pizza",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -4028,12 +4423,13 @@
       "independent days 2026",
       "omu",
       "cinema"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-04-19",
     "title": "Somber Tides",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -4041,12 +4437,13 @@
       "id25",
       "independent days 2026",
       "cinema"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-04-19",
     "title": "The Young Girls of Rochefort",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4054,85 +4451,93 @@
       "french with english subs",
       "cinema",
       "nouvelle vague"
-    ]
+    ],
+    "year": 1967
   },
   {
     "when": "2026-04-20",
     "title": "Rosebush Pruning",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-04-22",
     "title": "I Swear",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-23",
     "title": "Howl's Moving Castle",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
       "japanese with german subtitles",
-      "ghibli & beyond"
-    ]
+      "ghibli & beyond",
+      "cinema26",
+      "schauburg saal"
+    ],
+    "year": 2004
   },
   {
     "when": "2026-04-26",
     "title": "Dead Poets Society",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
-      "kult-sneak"
-    ]
+      "kult-sneak",
+      "cinema26",
+      "schauburg cinema",
+      "german dub"
+    ],
+    "year": 1989
   },
   {
     "when": "2026-04-27",
     "title": "The Frog and the Water",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "sneak",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-04-29",
     "title": "The Devil Wears Prada 2",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "ov sneak",
       "cinema"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-04-30",
     "title": "The Tale of The Princess Kaguya",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4140,12 +4545,13 @@
       "cinema",
       "ghibli & beyond",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 2013
   },
   {
     "when": "2026-05-03",
     "title": "The Day the Earth Stood Still",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4153,104 +4559,113 @@
       "cinema",
       "english with german subtitles",
       "traumfabrik"
-    ]
+    ],
+    "year": 1951
   },
   {
     "when": "2026-05-04",
     "title": "Guru",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "sneak",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-05-05",
     "title": "Michael",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
-      "cinema",
-      "ov"
-    ]
+      "ov",
+      "cinema26"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-05-06",
     "title": "Heel",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-05-10",
     "title": "La Strada",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "italian with german subtitles"
-    ]
+    ],
+    "year": 1954
   },
   {
     "when": "2026-05-11",
     "title": "LOL 2.0: Anne\u2019s Golden Hour",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "sneak",
       "cinema"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-05-12",
     "title": "Ni\u00f1xs",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "spanish with german subtitles"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-05-13",
     "title": "The North",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-05-16",
     "title": "The Guard",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2011
   },
   {
     "when": "2026-05-17",
     "title": "The Good, the Bad and the Ugly",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -4258,24 +4673,26 @@
       "cinema",
       "english with german subtitles",
       "traumfabrik"
-    ]
+    ],
+    "year": 1966
   },
   {
     "when": "2026-05-18",
     "title": "A Brief Affair",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "sneak",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-05-19",
     "title": "The Sheep Detectives",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4283,573 +4700,626 @@
       "cinema",
       "ov",
       "top2026"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-05-20",
     "title": "In the Grey",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "ov sneak",
       "cinema"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-05-22",
     "title": "Money from Home",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1953
   },
   {
     "when": "2026-05-22",
     "title": "Red Sundown",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1956
   },
   {
     "when": "2026-05-23",
     "title": "Mondo candido",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1975
   },
   {
     "when": "2026-05-23",
     "title": "On the Riviera",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1951
   },
   {
     "when": "2026-05-23",
     "title": "The Violent Four",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2026-05-23",
     "title": "The Long, Long Trailer",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
-      "schauburg",
-      "cinema",
-      "8th technicolor festival"
-    ]
+      "8th technicolor festival",
+      "cinema26",
+      "schauburg saal"
+    ],
+    "year": 1954
   },
   {
     "when": "2026-05-23",
     "title": "The Swimmer",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2026-05-23",
     "title": "Games",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1967
   },
   {
     "when": "2026-05-24",
     "title": "After the Fox",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1966
   },
   {
     "when": "2026-05-24",
     "title": "The Legend of Lobo",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1962
   },
   {
     "when": "2026-05-24",
     "title": "Mary Poppins",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1964
   },
   {
     "when": "2026-05-24",
     "title": "Lovers and Other Relatives",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1974
   },
   {
     "when": "2026-05-24",
     "title": "Medium Cool",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1969
   },
   {
     "when": "2026-05-25",
     "title": "Davy Crockett, King of the Wild Frontier",
-    "rating": 2.0,
+    "rating": 1.0,
     "rewatch": false,
     "liked": false,
     "tags": [
-      "schauburg",
-      "cinema",
-      "8th technicolor festival"
-    ]
+      "8th technicolor festival",
+      "schauburg saal",
+      "cinema26"
+    ],
+    "year": 1955
   },
   {
     "when": "2026-05-25",
     "title": "Model Shop",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1969
   },
   {
     "when": "2026-05-25",
     "title": "Adventures of Don Juan",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "8th technicolor festival"
-    ]
+    ],
+    "year": 1948
   },
   {
     "when": "2026-05-25",
     "title": "Kiss Me Kate",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
-      "schauburg",
-      "cinema",
-      "8th technicolor festival"
-    ]
+      "8th technicolor festival",
+      "cinema26",
+      "schauburg saal"
+    ],
+    "year": 1953
   },
   {
     "when": "2026-05-25",
     "title": "The Love That Remains",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-05-26",
     "title": "Perfect Blue",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "japanese with german subtitles",
-      "cinema",
-      "cineplex mannheim"
-    ]
+      "cineplex mannheim",
+      "cinema26",
+      "with fabio & elke"
+    ],
+    "year": 1997
   },
   {
     "when": "2026-05-27",
     "title": "Tuner",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-02",
     "title": "Telephones",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "museum of communication frankfurt"
-    ]
+    ],
+    "year": 1995
   },
   {
     "when": "2026-06-02",
     "title": "Fujiko",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-06-03",
     "title": "AnyMart",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-06-03",
     "title": "How Dare You?",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-03",
     "title": "Suzuki=Bakudan",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-03",
     "title": "5 Centimeters per Second",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-03",
     "title": "Night Flower",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-04",
     "title": "The Last Blossom",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-04",
     "title": "Blue Boy Trial",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-04",
     "title": "Sato and Sato",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-04",
     "title": "1st Kiss",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-05",
     "title": "Jinsei",
+    "rating": 1.0,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "26th nippon connection"
+    ],
+    "year": 2025
+  },
+  {
+    "when": "2026-06-05",
+    "title": "Chimney Town: Frozen in Time",
+    "rating": 1.5,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "26th nippon connection"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-06-05",
+    "title": "Fiamma",
+    "rating": 1.25,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "26th nippon connection"
+    ],
+    "year": 2025
+  },
+  {
+    "when": "2026-06-05",
+    "title": "A Pale View of Hills",
     "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "26th nippon connection"
-    ]
-  },
-  {
-    "when": "2026-06-05",
-    "title": "Chimney Town: Frozen in Time",
-    "rating": 3.0,
-    "rewatch": false,
-    "liked": false,
-    "tags": [
-      "26th nippon connection"
-    ]
-  },
-  {
-    "when": "2026-06-05",
-    "title": "Fiamma",
-    "rating": 2.5,
-    "rewatch": false,
-    "liked": false,
-    "tags": [
-      "26th nippon connection"
-    ]
-  },
-  {
-    "when": "2026-06-05",
-    "title": "A Pale View of Hills",
-    "rating": 4.0,
-    "rewatch": false,
-    "liked": false,
-    "tags": [
-      "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-05",
     "title": "New Group",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-06",
     "title": "Sai: Disaster",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-06",
     "title": "A Moon in the Ordinary",
-    "rating": 4.5,
+    "rating": 2.25,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-06",
     "title": "ChaO",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-06",
     "title": "Tiger",
-    "rating": 4.5,
+    "rating": 2.25,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-06",
     "title": "find me",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection",
       "nippon animation shorts awards winner"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-06",
     "title": "A New Dawn",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-06-07",
     "title": "Mag Mag",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-07",
     "title": "The Obsessed",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-07",
     "title": "All Greens",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection",
       "top2026"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-07",
     "title": "Two Seasons, Two Strangers",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-07",
     "title": "Tokyo Taxi",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "26th nippon connection",
       "top2026"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-15",
     "title": "The Fearless Vampire Killers",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "omu"
-    ]
+    ],
+    "year": 1967
   },
   {
     "when": "2026-06-15",
     "title": "Good Vibes Only",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
-      "cinema",
-      "sneak"
-    ]
+      "sneak",
+      "cinema26"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-06-17",
     "title": "Savage House",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
-      "schauburg",
-      "cinema",
-      "ov sneak"
-    ]
+      "ov sneak",
+      "cinema26",
+      "schauburg"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-06-18",
     "title": "The Wind Rises",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -4857,60 +5327,65 @@
       "cinema",
       "japanese with german subtitles",
       "ghibli & beyond volume 2"
-    ]
+    ],
+    "year": 2013
   },
   {
     "when": "2026-06-19",
     "title": "Backrooms",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
-      "ov"
-    ]
+      "ov",
+      "schauburg saal",
+      "cinema26"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-06-21",
     "title": "A Clockwork Orange",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "traumfabrik"
-    ]
+    ],
+    "year": 1971
   },
   {
     "when": "2026-06-22",
     "title": "Spices and Lies",
-    "rating": 2.0,
-    "rewatch": false,
-    "liked": false,
-    "tags": [
-      "schauburg",
-      "cinema",
-      "sneak"
-    ]
-  },
-  {
-    "when": "2026-06-24",
-    "title": "Dreams",
     "rating": 1.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
+      "sneak"
+    ],
+    "year": 2025
+  },
+  {
+    "when": "2026-06-24",
+    "title": "Dreams",
+    "rating": 0.5,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "schauburg",
+      "cinema",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-06-25",
     "title": "From Up on Poppy Hill",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4918,12 +5393,13 @@
       "cinema",
       "ghibli & beyond volume 2",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 2011
   },
   {
     "when": "2026-06-28",
     "title": "Fitzcarraldo",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4931,25 +5407,27 @@
       "cinema",
       "traumfabrik",
       "traumfabrik emotion cinema"
-    ]
+    ],
+    "year": 1982
   },
   {
     "when": "2026-06-28",
     "title": "The Matrix",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
       "kult-sneak",
-      "german dub"
-    ]
+      "german dub",
+      "cinema26",
+      "schauburg cinema"
+    ],
+    "year": 1999
   },
   {
     "when": "2026-06-29",
     "title": "The Money Maker",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4957,24 +5435,26 @@
       "cinema",
       "sneak",
       "german dub"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-07-01",
     "title": "Virginia Woolf's Night & Day",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-07-02",
     "title": "Grave of the Fireflies",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4982,12 +5462,13 @@
       "cinema",
       "ghibli & beyond volume 2",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2026-07-05",
     "title": "Buena Vista Social Club",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -4995,24 +5476,26 @@
       "cinema",
       "spanish and english with german subtitles",
       "traumfabrik emotion cinema"
-    ]
+    ],
+    "year": 1999
   },
   {
     "when": "2026-07-06",
     "title": "Love In Separate Beds",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-07-08",
     "title": "Toy Story 5",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5021,25 +5504,27 @@
       "ov sneak",
       "topstats",
       "top2026"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-07-09",
     "title": "Howl's Moving Castle",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
       "japanese with german subtitles",
-      "ghibli & beyond volume 2"
-    ]
+      "ghibli & beyond volume 2",
+      "cinema26",
+      "schauburg saal"
+    ],
+    "year": 2004
   },
   {
     "when": "2026-07-12",
     "title": "Blue Velvet",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -5047,65 +5532,71 @@
       "cinema",
       "traumfabrik emotion cinema",
       "english with german subtitles"
-    ]
+    ],
+    "year": 1986
   },
   {
     "when": "2026-07-12",
     "title": "Toy Story",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "blu-ray",
       "4k blu-ray"
-    ]
+    ],
+    "year": 1995
   },
   {
     "when": "2026-07-12",
     "title": "Toy Story 2",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "4k blu-ray"
-    ]
+    ],
+    "year": 1999
   },
   {
     "when": "2026-07-13",
     "title": "Toy Story 3",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "4k blu-ray"
-    ]
+    ],
+    "year": 2010
   },
   {
     "when": "2026-07-13",
     "title": "Toy Story 4",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "4k blu-ray"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2026-07-13",
     "title": "Riki-Oh: The Story of Ricky",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "4k blu-ray",
       "uncut",
       "german dub"
-    ]
+    ],
+    "year": 1991
   },
   {
     "when": "2026-07-13",
     "title": "Marsupilami",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5113,24 +5604,26 @@
       "cinema",
       "sneak",
       "german dub"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-07-15",
     "title": "The Invite",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-07-16",
     "title": "Whisper of the Heart",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5138,61 +5631,66 @@
       "cinema",
       "ghibli & beyond volume 2",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 1995
   },
   {
     "when": "2026-07-19",
     "title": "Joker",
-    "rating": 3.0,
-    "rewatch": false,
+    "rating": 1.5,
+    "rewatch": true,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
       "english with german subtitles",
-      "traumfabrik emotion cinema"
-    ]
+      "traumfabrik emotion cinema",
+      "cinema26",
+      "schauburg cinema"
+    ],
+    "year": 2019
   },
   {
     "when": "2026-07-20",
     "title": "H Is for Hawk",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
-      "cinema",
       "sneak",
-      "german dub"
-    ]
+      "german dub",
+      "cinema26"
+    ],
+    "year": 2025
   },
   {
     "when": "2026-07-22",
     "title": "Sunny Dancer",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-07-22",
     "title": "The Little Orphan",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema"
-    ]
+    ],
+    "year": 1949
   },
   {
     "when": "2026-07-23",
     "title": "The Girl Who Leapt Through Time",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5200,37 +5698,40 @@
       "cinema",
       "ghibli & beyond volume 2",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 2006
   },
   {
     "when": "2026-07-25",
     "title": "Toy Story 5",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "cinema",
       "ov",
       "cineplex capitol kassel"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-07-26",
     "title": "The Miracle of Bern",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
-      "schauburg",
-      "cinema",
       "kult-sneak",
-      "german dub"
-    ]
+      "german dub",
+      "cinema26",
+      "schauburg cinema"
+    ],
+    "year": 2003
   },
   {
     "when": "2026-07-27",
     "title": "Bitter Christmas",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5238,12 +5739,13 @@
       "cinema",
       "sneak",
       "german dub"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-07-28",
     "title": "Jane Austen's Period Drama",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5252,12 +5754,13 @@
       "english with german subtitles",
       "live-action short film",
       "oscars 2026"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-07-28",
     "title": "Butcher's Stain",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5265,12 +5768,13 @@
       "cinema",
       "oscars 2026",
       "live-action short film"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-07-28",
     "title": "The Singers",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5278,12 +5782,13 @@
       "cinema",
       "oscars 2026",
       "live-action short film"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-07-28",
     "title": "Two People Exchanging Saliva",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5291,12 +5796,13 @@
       "cinema",
       "oscars 2026",
       "live-action short film"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-07-28",
     "title": "A Friend of Dorothy",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5304,36 +5810,39 @@
       "cinema",
       "oscars 2026",
       "live-action short film"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-07-28",
     "title": "Obsession",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
-      "ov"
-    ]
+      "ov",
+      "cinema26",
+      "schauburg cinema"
+    ],
+    "year": 2025
   },
   {
     "when": "2026-07-29",
     "title": "You, Me & Tuscany",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-07-30",
     "title": "Ghost in the Shell",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -5341,25 +5850,27 @@
       "cinema",
       "ghibli & beyond volume 2",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 1995
   },
   {
     "when": "2026-08-01",
     "title": "The Odyssey",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
-      "schauburg",
-      "cinema",
       "ov",
-      "70mm"
-    ]
+      "70mm",
+      "schauburg saal",
+      "cinema26"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-03",
     "title": "Let It Rain",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5367,12 +5878,13 @@
       "cinema",
       "sneak",
       "german dub"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-08-04",
     "title": "The Terminator",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5380,24 +5892,26 @@
       "filmpalast",
       "german dub",
       "best of cinema"
-    ]
+    ],
+    "year": 1984
   },
   {
     "when": "2026-08-05",
     "title": "LifeHack",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
-      "ov sneak"
-    ]
+      "ov sneak",
+      "schauburg cinema",
+      "cinema26"
+    ],
+    "year": 2025
   },
   {
     "when": "2026-08-06",
     "title": "Only Yesterday",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5406,12 +5920,13 @@
       "japanese with german subtitles",
       "ghibli & beyond volume 2",
       "original sound"
-    ]
+    ],
+    "year": 1991
   },
   {
     "when": "2026-08-07",
     "title": "Ghost in the Shell",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -5419,12 +5934,13 @@
       "cinema",
       "japanese with german subtitles",
       "original sound"
-    ]
+    ],
+    "year": 1995
   },
   {
     "when": "2026-08-10",
     "title": "A Stroll to Syracuse",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5432,12 +5948,13 @@
       "cinema",
       "sneak",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-12",
     "title": "One Night Only",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5445,26 +5962,28 @@
       "cinema",
       "ov sneak",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-13",
     "title": "Princess Mononoke",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
       "original sound",
       "ghibli & beyond volume 2",
-      "japanese with german subtitles"
-    ]
+      "japanese with german subtitles",
+      "schauburg saal",
+      "cinema26"
+    ],
+    "year": 1997
   },
   {
     "when": "2026-08-14",
     "title": "Exit 8",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5472,60 +5991,65 @@
       "cinema",
       "original sound",
       "japanese with german subtitles"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-08-16",
     "title": "Akira",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "camerazwo",
       "german dub"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2026-08-17",
     "title": "Prosecution",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
-      "cinema",
       "sneak",
-      "original sound"
-    ]
+      "original sound",
+      "cinema26"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-18",
     "title": "Vampire Hunter D",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "dvd",
       "original sound",
       "german subtitles"
-    ]
+    ],
+    "year": 1985
   },
   {
     "when": "2026-08-19",
     "title": "No Time for Nuts",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema",
       "short before sneak"
-    ]
+    ],
+    "year": 2006
   },
   {
     "when": "2026-08-19",
     "title": "Christy",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5533,27 +6057,27 @@
       "cinema",
       "ov sneak",
       "original sound"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-08-20",
     "title": "Spirited Away",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
-      "schauburg",
-      "cinema",
-      "original sound",
       "japanese with german subtitles",
       "ghibli & beyond volume 2",
-      "cinema26"
-    ]
+      "cinema26",
+      "schauburg saal"
+    ],
+    "year": 2001
   },
   {
     "when": "2026-08-20",
     "title": "Teenage Sex and Death at Camp Miasma",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5561,92 +6085,99 @@
       "cinema",
       "original sound",
       "cinema26"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-21",
     "title": "Vampire Hunter D: Bloodlust",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "dvd",
       "german dub"
-    ]
+    ],
+    "year": 2000
   },
   {
     "when": "2026-08-23",
     "title": "The Punisher",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "dvd",
       "original sound"
-    ]
+    ],
+    "year": 2004
   },
   {
     "when": "2026-08-23",
     "title": "The City of the Dead",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "original sound",
       "blu-ray"
-    ]
+    ],
+    "year": 1960
   },
   {
     "when": "2026-08-23",
     "title": "Night of the Comet",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "blu-ray",
       "original sound"
-    ]
+    ],
+    "year": 1984
   },
   {
     "when": "2026-08-23",
     "title": "A Thief in the Night",
-    "rating": 1.5,
+    "rating": 0.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "original sound",
       "dvd"
-    ]
+    ],
+    "year": 1972
   },
   {
     "when": "2026-08-23",
     "title": "If Footmen Tire You, What Will Horses Do?",
-    "rating": 0.5,
+    "rating": 0.25,
     "rewatch": false,
     "liked": false,
     "tags": [
       "blu-ray",
       "original sound"
-    ]
+    ],
+    "year": 1971
   },
   {
     "when": "2026-08-24",
     "title": "The Odyssey",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": false,
     "tags": [
       "original sound",
       "imax",
       "filmpalast am zkm",
-      "cinema",
       "cinema26"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-24",
     "title": "Adam's Eight",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5655,12 +6186,13 @@
       "cinema26",
       "sneak",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-25",
     "title": "Detective Conan: Fallen Angel of the Highway",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5668,14 +6200,14 @@
       "japanese with german subtitles",
       "cineplex mannheim",
       "cinema26",
-      "cinema",
-      "top2026"
-    ]
+      "with fabio & elke"
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-26",
     "title": "Bad Apples",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5684,12 +6216,13 @@
       "cinema26",
       "ov sneak",
       "original sound"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-08-27",
     "title": "Castle in the Sky",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -5699,12 +6232,13 @@
       "original sound",
       "japanese with german subtitles",
       "ghibli & beyond volume 2"
-    ]
+    ],
+    "year": 1986
   },
   {
     "when": "2026-08-27",
     "title": "The Dog Stars",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5712,12 +6246,13 @@
       "cinema",
       "cinema26",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-29",
     "title": "Terminator 2: Judgment Day",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5725,12 +6260,13 @@
       "filmpalast am zkm",
       "german dub",
       "cinema26"
-    ]
+    ],
+    "year": 1991
   },
   {
     "when": "2026-08-29",
     "title": "Toy Story 5",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -5738,35 +6274,38 @@
       "cinema",
       "cinema26",
       "german dub"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-08-29",
     "title": "The Terminator",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
       "4k blu-ray",
       "original sound"
-    ]
+    ],
+    "year": 1984
   },
   {
     "when": "2026-08-30",
     "title": "Terminator 2: Judgment Day",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
       "original sound",
       "4k blu-ray",
       "top2026"
-    ]
+    ],
+    "year": 1991
   },
   {
     "when": "2026-08-30",
     "title": "The Full Monty",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5775,12 +6314,13 @@
       "cinema26",
       "kult-sneak",
       "german dub"
-    ]
+    ],
+    "year": 1997
   },
   {
     "when": "2026-08-31",
     "title": "Toy Story 5",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -5789,12 +6329,13 @@
       "german dub",
       "cinema26",
       "top2026"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-01",
     "title": "Memories",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5803,12 +6344,13 @@
       "cinema26",
       "japanese with german subtitles",
       "original sound"
-    ]
+    ],
+    "year": 1995
   },
   {
     "when": "2026-09-02",
     "title": "Leviticus",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5816,12 +6358,13 @@
       "cinema26",
       "original sound",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-02",
     "title": "Hex",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5829,12 +6372,13 @@
       "cinema26",
       "original sound",
       "norwegian with english subs"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-03",
     "title": "At the Place of Ghosts",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5842,26 +6386,27 @@
       "cinema26",
       "original sound",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-03",
     "title": "The Birthday Party",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
-      "cinema",
       "cinema26",
       "original sound",
       "french with english subs",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-03",
     "title": "Carolina Caroline",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5871,12 +6416,13 @@
       "zoo palast",
       "berlin",
       "original sound"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-04",
     "title": "Blades of the Guardians",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5887,12 +6433,13 @@
       "berlin",
       "zoo palast",
       "chinese with english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-04",
     "title": "Recluse",
-    "rating": 2.0,
+    "rating": 1.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5902,12 +6449,13 @@
       "cinema26",
       "berlin",
       "zoo palast"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-04",
     "title": "The Restoration at Grayson Manor",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5917,12 +6465,13 @@
       "zoo palast",
       "fantasy filmfest",
       "original sound"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-04",
     "title": "Never After Dark",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5933,12 +6482,13 @@
       "fantasy filmfest",
       "original sound",
       "english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-04",
     "title": "Buddy",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5948,12 +6498,13 @@
       "berlin",
       "zoo palast",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-04",
     "title": "Tristes Tropiques",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -5964,12 +6515,13 @@
       "deutschlandpremiere",
       "original sound",
       "english subtitles"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-05",
     "title": "Mark\u2018s invisible hand",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5978,12 +6530,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "Stone Growth",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -5992,12 +6545,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "A man going his own way",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6006,12 +6560,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "Pockets of Happiness",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6020,12 +6575,13 @@
       "fantasy filmfest",
       "berlin",
       "zoo palast"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-05",
     "title": "Loss of Altitude",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -6034,12 +6590,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "Window Shopper",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6048,12 +6605,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "Vertiginous",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6062,12 +6620,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "AnyMart",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -6078,28 +6637,29 @@
       "fantasy filmfest",
       "original sound",
       "english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "Species",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
-      "cinema",
       "cinema26",
       "berlin",
       "zoo palast",
       "fantasy filmfest",
       "original sound",
       "english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "Hokum",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6109,12 +6669,13 @@
       "zoo palast",
       "fantasy filmfest",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-05",
     "title": "A Chinese Ghost Story",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6125,12 +6686,13 @@
       "fantasy filmfest",
       "original sound",
       "english subtitles"
-    ]
+    ],
+    "year": 1987
   },
   {
     "when": "2026-09-06",
     "title": "Don't Look Now",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6139,12 +6701,13 @@
       "fantasy filmfest",
       "berlin",
       "zoo palast"
-    ]
+    ],
+    "year": 1973
   },
   {
     "when": "2026-09-06",
     "title": "Charlie Is Not a Boy",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6153,12 +6716,13 @@
       "fantasy filmfest",
       "berlin",
       "zoo palast"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-06",
     "title": "The Last Jiangshi",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6167,12 +6731,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-06",
     "title": "Man Eating Pussy",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6181,12 +6746,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-06",
     "title": "Goodbye, Monster",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6195,12 +6761,13 @@
       "berlin",
       "fantasy filmfest",
       "zoo palast"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-06",
     "title": "Flock",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6209,12 +6776,13 @@
       "fantasy filmfest",
       "cinema26",
       "cinema"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-06",
     "title": "Square Peg in a Black Hole",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6222,12 +6790,13 @@
       "zoo palast",
       "fantasy filmfest",
       "cinema26"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-06",
     "title": "In The Weeds",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6235,12 +6804,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-06",
     "title": "Book U Can Ask ???s",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6248,12 +6818,13 @@
       "fantasy filmfest",
       "berlin",
       "zoo palast"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-06",
     "title": "Jealous People Are Ugly People",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6261,12 +6832,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-06",
     "title": "The Old Lady and the Eternity",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6274,12 +6846,13 @@
       "zoo palast",
       "berlin",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-06",
     "title": "The Plague",
-    "rating": 4.5,
+    "rating": 2.25,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6288,12 +6861,13 @@
       "zoo palast",
       "fantasy filmfest",
       "original sound"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-06",
     "title": "Mutter: The Diary of a Mother",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6303,12 +6877,13 @@
       "zoo palast",
       "original sound",
       "english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-06",
     "title": "The Ones Who Grieve",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6316,12 +6891,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-07",
     "title": "Motherwitch",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6329,12 +6905,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-07",
     "title": "Nervous",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6343,12 +6920,13 @@
       "berlin",
       "zoo palast",
       "fantasy filmfest"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-07",
     "title": "The Fox",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6357,12 +6935,13 @@
       "fantasy filmfest",
       "zoo palast",
       "berlin"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-07",
     "title": "The Chaser",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6372,12 +6951,13 @@
       "fantasy filmfest",
       "original sound",
       "english subtitles"
-    ]
+    ],
+    "year": 2008
   },
   {
     "when": "2026-09-08",
     "title": "Beasts of the Southern Wild",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6386,12 +6966,13 @@
       "fantasy filmfest",
       "berlin",
       "zoo palast"
-    ]
+    ],
+    "year": 2012
   },
   {
     "when": "2026-09-08",
     "title": "Unholy Night",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6400,12 +6981,13 @@
       "zoo palast",
       "fantasy filmfest",
       "berlin"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-08",
     "title": "You Are the Film",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6415,12 +6997,13 @@
       "fantasy filmfest",
       "zoo palast",
       "english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-08",
     "title": "Sicko",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6430,12 +7013,13 @@
       "berlin",
       "fantasy filmfest",
       "english subtitles"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-08",
     "title": "Ghost in the Cell",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6445,12 +7029,13 @@
       "berlin",
       "zoo palast",
       "english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-09",
     "title": "Alter Ego",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6460,12 +7045,13 @@
       "zoo palast",
       "fantasy filmfest",
       "english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-09",
     "title": "Another World",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6475,12 +7061,13 @@
       "berlin",
       "zoo palast",
       "english subtitles"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-09",
     "title": "Fuck My Son!",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6489,12 +7076,13 @@
       "fantasy filmfest",
       "berlin",
       "zoo palast"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-09",
     "title": "Hope",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6504,12 +7092,13 @@
       "berlin",
       "zoo palast",
       "english subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-10",
     "title": "Paprika",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6518,48 +7107,52 @@
       "english subtitles",
       "berlin",
       "babylon"
-    ]
+    ],
+    "year": 2006
   },
   {
     "when": "2026-09-14",
     "title": "Chopin, a Sonata in Paris",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
       "cinema26",
       "schauburg",
       "sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-15",
     "title": "Fatherland",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-16",
     "title": "Yankee Doodle Daffy",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema26",
       "original sound"
-    ]
+    ],
+    "year": 1943
   },
   {
     "when": "2026-09-16",
     "title": "Pressure",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6567,36 +7160,39 @@
       "cinema26",
       "original sound",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-20",
     "title": "Coyote vs. Acme",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "filmpalast am zkm"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-20",
     "title": "Toy Story 5",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "cinema26",
       "german dub",
       "filmpalast am zkm"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-20",
     "title": "The Raid",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6604,34 +7200,37 @@
       "original sound",
       "german subtitles",
       "uncut"
-    ]
+    ],
+    "year": 2011
   },
   {
     "when": "2026-09-20",
     "title": "In the Mouth of Madness",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "original sound",
       "blu-ray"
-    ]
+    ],
+    "year": 1994
   },
   {
     "when": "2026-09-20",
     "title": "Event Horizon",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "original sound",
       "dvd"
-    ]
+    ],
+    "year": 1997
   },
   {
     "when": "2026-09-21",
     "title": "How Can I Help",
-    "rating": 2.0,
+    "rating": 1.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6639,12 +7238,13 @@
       "schauburg",
       "sneak",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-23",
     "title": "Spa Weekend",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6652,24 +7252,26 @@
       "original sound",
       "fantasy filmfest",
       "schauburg"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-26",
     "title": "Primetime",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-27",
     "title": "Toy Story 5",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -6677,12 +7279,13 @@
       "german dub",
       "filmpalast am zkm",
       "wampen woody"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-09-27",
     "title": "Chocolat",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6690,12 +7293,13 @@
       "schauburg",
       "german dub",
       "kult-sneak"
-    ]
+    ],
+    "year": 2000
   },
   {
     "when": "2026-09-28",
     "title": "Sundays",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6703,12 +7307,13 @@
       "cinema26",
       "sneak",
       "german dub"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-30",
     "title": "Maspalomas",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6716,12 +7321,13 @@
       "original sound",
       "german subtitles",
       "cinema26"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-09-30",
     "title": "Bob Trevino Likes It",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6729,48 +7335,52 @@
       "schauburg",
       "original sound",
       "ov sneak"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-10-02",
     "title": "Digger",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg",
       "cinema26",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-03",
     "title": "Resident Evil",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "filmpalast am zkm"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-03",
     "title": "Toy Story 5",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "cinema26",
       "filmpalast am zkm",
       "german dub"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-03",
     "title": "Dear You",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6778,24 +7388,26 @@
       "original sound",
       "english subtitles",
       "universum city kino"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-04",
     "title": "Verity",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "cinema26",
       "original sound",
       "filmpalast am zkm"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-05",
     "title": "Hope",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -6803,50 +7415,52 @@
       "cinema26",
       "german dub",
       "sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-06",
     "title": "Watching People Watching Birds",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "cinema26",
       "schauburg",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-06",
     "title": "Digger",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "cinema26",
       "schauburg",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-07",
     "title": "Gift Wrapped",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg",
       "cinema26",
-      "original sound",
-      "ov sneak",
-      "short before sneak"
-    ]
+      "original sound"
+    ],
+    "year": 1952
   },
   {
     "when": "2026-10-07",
     "title": "Sense and Sensibility",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6854,12 +7468,13 @@
       "cinema26",
       "original sound",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-08",
     "title": "Ryan's Daughter",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6868,12 +7483,13 @@
       "german dub",
       "70mm",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 1970
   },
   {
     "when": "2026-10-09",
     "title": "Savage Pampas",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6881,12 +7497,13 @@
       "cinema26",
       "german dub",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 1966
   },
   {
     "when": "2026-10-09",
     "title": "Baraka",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6894,12 +7511,13 @@
       "cinema26",
       "original sound",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 1992
   },
   {
     "when": "2026-10-09",
     "title": "Disclosure Day",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6907,12 +7525,13 @@
       "cinema26",
       "original sound",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-10",
     "title": "Custer of the West",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6920,12 +7539,13 @@
       "cinema26",
       "german dub",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 1967
   },
   {
     "when": "2026-10-10",
     "title": "Marty Supreme",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -6933,12 +7553,13 @@
       "cinema26",
       "original sound",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-10-10",
     "title": "Far and Away",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6946,12 +7567,13 @@
       "cinema26",
       "german dub",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 1992
   },
   {
     "when": "2026-10-11",
     "title": "Night of the Living Dead",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6959,12 +7581,13 @@
       "filmpalast am zkm",
       "german dub",
       "black&white"
-    ]
+    ],
+    "year": 1968
   },
   {
     "when": "2026-10-11",
     "title": "Cut",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -6972,12 +7595,13 @@
       "cinema26",
       "original sound",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 2024
   },
   {
     "when": "2026-10-11",
     "title": "Forever\u2026Forever",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -6985,12 +7609,13 @@
       "cinema26",
       "original sound",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-11",
     "title": "Project Hail Mary",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -6999,12 +7624,13 @@
       "original sound",
       "german dub",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-11",
     "title": "Terminator 2: Judgment Day",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -7012,12 +7638,13 @@
       "cinema26",
       "original sound",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 1991
   },
   {
     "when": "2026-10-11",
     "title": "The Big Blue",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7025,12 +7652,13 @@
       "cinema26",
       "german dub",
       "todd ao 70mm film festival"
-    ]
+    ],
+    "year": 1988
   },
   {
     "when": "2026-10-12",
     "title": "The Blood Countess",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7038,12 +7666,13 @@
       "cinema26",
       "original sound",
       "sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-14",
     "title": "The Thing with Feathers",
-    "rating": 1.0,
+    "rating": 0.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7051,24 +7680,26 @@
       "cinema26",
       "original sound",
       "ov sneak"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-10-17",
     "title": "Street Fighter",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "cinema26",
       "original sound",
       "filmpalast am zkm"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-19",
     "title": "Agnes & Amir",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7076,12 +7707,13 @@
       "cinema26",
       "original sound",
       "sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-21",
     "title": "A Talent for Murder",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7089,12 +7721,13 @@
       "cinema26",
       "original sound",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-25",
     "title": "Toy Story 5",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
@@ -7102,12 +7735,13 @@
       "cinema26",
       "german dub",
       "schauburg cinema"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-25",
     "title": "Absolute Power",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7116,12 +7750,13 @@
       "original sound",
       "kult-sneak",
       "retro-sneak"
-    ]
+    ],
+    "year": 1997
   },
   {
     "when": "2026-10-26",
     "title": "Klara and the Sun",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7129,85 +7764,92 @@
       "schauburg saal",
       "german dub",
       "sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-27",
     "title": "Arr. for a Scene",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg bambi",
       "cinema26",
       "original sound"
-    ]
+    ],
+    "year": 2017
   },
   {
     "when": "2026-10-27",
     "title": "I'll Be Your Kettle",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg bambi",
       "original sound",
       "cinema26"
-    ]
+    ],
+    "year": 2021
   },
   {
     "when": "2026-10-27",
     "title": "Human Nature",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg bambi"
-    ]
+    ],
+    "year": 2019
   },
   {
     "when": "2026-10-27",
     "title": "Papier m\u00e2ch\u00e9",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg bambi"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-10-27",
     "title": "Heavenly",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg bambi"
-    ]
+    ],
+    "year": 2000
   },
   {
     "when": "2026-10-28",
     "title": "Wildwood",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "ov sneak",
       "schauburg saal"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-10-29",
     "title": "Dirty Dancing",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7215,32 +7857,35 @@
       "original sound",
       "german dub",
       "schauburg saal"
-    ]
+    ],
+    "year": 1987
   },
   {
     "when": "2026-10-31",
     "title": "Krabat",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg bambi"
-    ]
+    ],
+    "year": 2008
   },
   {
     "when": "2026-10-31",
     "title": "Wildwood",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
-    "tags": []
+    "tags": [],
+    "year": 2026
   },
   {
     "when": "2026-10-31",
     "title": "Carnival of Souls",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7248,12 +7893,13 @@
       "original sound",
       "schauburg cinema",
       "halloween double feature"
-    ]
+    ],
+    "year": 1962
   },
   {
     "when": "2026-10-31",
     "title": "Invasion of the Body Snatchers",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7261,12 +7907,13 @@
       "original sound",
       "german dub",
       "halloween double feature"
-    ]
+    ],
+    "year": 1956
   },
   {
     "when": "2026-11-01",
     "title": "Metropolis",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7274,24 +7921,26 @@
       "original sound",
       "cinema26",
       "traumfabrik"
-    ]
+    ],
+    "year": 1927
   },
   {
     "when": "2026-11-02",
     "title": "April X",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
       "cinema26",
       "sneak",
       "schauburg saal"
-    ]
+    ],
+    "year": 2025
   },
   {
     "when": "2026-11-03",
     "title": "Rocky",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7299,48 +7948,52 @@
       "german dub",
       "filmpalast am zkm",
       "adrian"
-    ]
+    ],
+    "year": 1976
   },
   {
     "when": "2026-11-04",
     "title": "Wild Horse Nine",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "schauburg saal",
       "ov sneak",
       "original sound"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-05",
     "title": "The Umbrellas of Cherbourg",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
-    "liked": false,
+    "liked": true,
     "tags": [
       "schauburg saal",
       "original sound",
       "german subtitles"
-    ]
+    ],
+    "year": 1964
   },
   {
     "when": "2026-11-06",
     "title": "Wildwood",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg saal"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-08",
     "title": "Desk Set",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7349,24 +8002,26 @@
       "german subtitles",
       "traumfabrik",
       "schauburg saal"
-    ]
+    ],
+    "year": 1957
   },
   {
     "when": "2026-11-08",
     "title": "Klara and the Sun",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg saal"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-09",
     "title": "Just an Illusion",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7374,24 +8029,26 @@
       "german dub",
       "schauburg saal",
       "sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-10",
     "title": "Alice in the Cities",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "original sound",
       "blu-ray",
       "criterion"
-    ]
+    ],
+    "year": 1974
   },
   {
     "when": "2026-11-11",
     "title": "The Only Living Pickpocket in New York",
-    "rating": 3.5,
+    "rating": 1.75,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7399,95 +8056,103 @@
       "original sound",
       "schauburg cinema",
       "ov sneak"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-12",
     "title": "Cabaret",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg saal"
-    ]
+    ],
+    "year": 1972
   },
   {
     "when": "2026-11-12",
     "title": "Her Private Hell",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "schauburg saal",
       "original sound",
       "cinema26"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-13",
     "title": "Prospect",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
       "original sound",
       "4k",
       "blu-ray"
-    ]
+    ],
+    "year": 2018
   },
   {
     "when": "2026-11-13",
     "title": "The Boogeyman",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
       "original sound",
       "4k"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2026-11-13",
     "title": "Wildwood",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "cinema26",
       "original sound",
       "schauburg saal"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-14",
     "title": "Coraline",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": false,
     "liked": true,
     "tags": [
       "original sound",
       "4k",
       "blu-ray"
-    ]
+    ],
+    "year": 2009
   },
   {
     "when": "2026-11-14",
     "title": "Wildwood",
-    "rating": 5.0,
+    "rating": 2.5,
     "rewatch": true,
     "liked": true,
     "tags": [
       "cinema26",
       "schauburg saal",
       "german dub"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-14",
     "title": "La Bola Negra",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7495,12 +8160,13 @@
       "original sound",
       "german subtitles",
       "schauburg saal"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-15",
     "title": "A.I. Artificial Intelligence",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7509,12 +8175,13 @@
       "german subtitles",
       "traumfabrik",
       "schauburg cinema"
-    ]
+    ],
+    "year": 2001
   },
   {
     "when": "2026-11-16",
     "title": "The Incomer",
-    "rating": 4.0,
+    "rating": 2.0,
     "rewatch": false,
     "liked": true,
     "tags": [
@@ -7522,12 +8189,13 @@
       "german dub",
       "sneak",
       "schauburg saal"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-17",
     "title": "Leica \u2013 A Century of Vision",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7535,20 +8203,22 @@
       "original sound",
       "schauburg saal",
       "german subtitles"
-    ]
+    ],
+    "year": 2026
   },
   {
     "when": "2026-11-17",
     "title": "Her Private Hell",
-    "rating": 3.0,
+    "rating": 1.5,
     "rewatch": true,
     "liked": false,
-    "tags": []
+    "tags": [],
+    "year": 2026
   },
   {
     "when": "2026-11-18",
     "title": "The Miracle Club",
-    "rating": 2.5,
+    "rating": 1.25,
     "rewatch": false,
     "liked": false,
     "tags": [
@@ -7556,7 +8226,8 @@
       "original sound",
       "ov sneak",
       "schauburg saal"
-    ]
+    ],
+    "year": 2023
   },
   {
     "when": "2026-11-19",
@@ -7585,5 +8256,135 @@
       "cinema26"
     ],
     "year": 1973
+  },
+  {
+    "when": "2026-11-20",
+    "title": "Wildwood",
+    "rating": 2.5,
+    "rewatch": true,
+    "liked": true,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "german subtitles",
+      "universum city"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-20",
+    "title": "Wildwood",
+    "rating": 2.5,
+    "rewatch": true,
+    "liked": true,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "filmpalast am zkm",
+      "shush me prue",
+      "prue akira slide"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-21",
+    "title": "Wildwood",
+    "rating": 2.5,
+    "rewatch": true,
+    "liked": true,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "schauburg bambi"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-21",
+    "title": "NAZA",
+    "rating": 2.0,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "german subtitles",
+      "schauburg saal"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-21",
+    "title": "Die 2050er - Everything will change",
+    "rating": 1.0,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "dvd",
+      "original sound"
+    ],
+    "year": 2021
+  },
+  {
+    "when": "2026-11-21",
+    "title": "The Last Bus",
+    "rating": 1.5,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "original sound",
+      "blu-ray"
+    ],
+    "year": 2021
+  },
+  {
+    "when": "2026-11-21",
+    "title": "On-Gaku: Our Sound",
+    "rating": 2.5,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "dvd",
+      "japanese with german subtitles"
+    ],
+    "year": 2019
+  },
+  {
+    "when": "2026-11-21",
+    "title": "Companion",
+    "rating": 2.0,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "original sound",
+      "4k blu-ray"
+    ],
+    "year": 2025
+  },
+  {
+    "when": "2026-11-21",
+    "title": "Chungking Express",
+    "rating": 2.0,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "original sound",
+      "german subtitles",
+      "dvd"
+    ],
+    "year": 1994
+  },
+  {
+    "when": "2026-11-21",
+    "title": "Wrong Move",
+    "rating": 1.5,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "original sound",
+      "blu-ray",
+      "criterion"
+    ],
+    "year": 1975
   }
 ]
