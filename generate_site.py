@@ -354,6 +354,7 @@ PAGE = """<!doctype html>
 <meta name="author" content="sirconanad">
 <meta name="theme-color" content="#0f1115">
 <link rel="canonical" href="https://sirconanad.github.io/">
+<link rel="me" href="https://mstdn.fun.systems/@schmelle">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="sirconanad · cinema">
 <meta property="og:locale" content="en_GB">
