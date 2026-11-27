@@ -8386,5 +8386,109 @@
       "criterion"
     ],
     "year": 1975
+  },
+  {
+    "when": "2026-11-22",
+    "title": "Plug & Pray",
+    "rating": 2.0,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "schauburg cinema",
+      "cinema26",
+      "original sound",
+      "german subtitles"
+    ],
+    "year": 2010
+  },
+  {
+    "when": "2026-11-22",
+    "title": "Ebenezer",
+    "rating": 2.0,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "schauburg saal"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-23",
+    "title": "No Good Men",
+    "rating": 1.25,
+    "rewatch": false,
+    "liked": false,
+    "tags": [
+      "sneak",
+      "cinema26",
+      "german dub",
+      "schauburg saal"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-24",
+    "title": "Take It or Leave It",
+    "rating": 2.5,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "schauburg bambi"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-25",
+    "title": "Wildwood",
+    "rating": 2.5,
+    "rewatch": true,
+    "liked": true,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "filmpalast am zkm"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-25",
+    "title": "I Play Rocky",
+    "rating": 2.0,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "ov sneak",
+      "schauburg saal"
+    ],
+    "year": 2026
+  },
+  {
+    "when": "2026-11-26",
+    "title": "Grease",
+    "rating": 2.0,
+    "rewatch": false,
+    "liked": true,
+    "tags": [
+      "cinema26",
+      "original sound",
+      "german subtitles",
+      "schauburg saal"
+    ],
+    "year": 1978
+  },
+  {
+    "when": "2026-11-26",
+    "title": "Wildwood",
+    "rating": 2.5,
+    "rewatch": true,
+    "liked": true,
+    "tags": [],
+    "year": 2026
   }
 ]

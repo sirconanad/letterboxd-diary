@@ -306,6 +306,11 @@ def merge_diary(merged: list[dict], export_entries: list[Entry]) -> list[dict]:
         else:
             out.append(row)  # no longer in the export -> keep the old record
 
+    # Append export rows for film/date keys not present in diary.json yet.
+    for key, rows in export_by_key.items():
+        if key not in replaced:
+            out.extend(rows)
+
     out.sort(key=lambda r: r["when"])
     return out
 
